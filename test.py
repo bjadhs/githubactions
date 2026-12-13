@@ -1,7 +1,3 @@
-import os
-import sys
-
-
 def calculate_total(a, b):
     if a is None:
         print("Missing value")
