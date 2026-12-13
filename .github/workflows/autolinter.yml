@@ -1,1 +1,23 @@
+name: Auto Linter
+on: 
+  push: 
+  
+jobs:
+  code:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Clone the code
+        uses: actions/checkout@v7
 
+      - name: Install Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+
+      - name: Install Linter
+        run: pip install ruff
+
+      - name: Check files for linting
+        run: ruff check .
+
+      
