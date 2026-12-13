@@ -1,16 +1,16 @@
-import os, sys
-import json  
+import os
+import sys
 
-def   calculate_Total( a,b ):
-    unused_variable = 42 
-    if a == None: 
-        print( "Missing value" )
-        return
-    
-    # Line too long (E501)
-    result = a + b + 1000000000000000000000000000000000000000000000000000000000000000000000000000
-    
+
+def calculate_total(a, b):
+    if a is None:
+        print("Missing value")
+        return None
+
+    offset = 10**75
+    result = a + b + offset
+
     try:
         return result / 0
-    except: 
+    except ZeroDivisionError:
         return 0
