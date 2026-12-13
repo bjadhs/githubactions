@@ -4,4 +4,4 @@ jobs:
   runner:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "{{ runner.os }}"
+      - run: echo "${{ runner.os }}"
